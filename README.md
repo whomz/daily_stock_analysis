@@ -1,3 +1,4 @@
+<!-- GitHub Actions cloud deployment enabled -->
 <div align="center">
 
 # 📈 股票智能分析系统
